@@ -82,3 +82,4 @@ echo "3. Liste des librairies Python système enregistrée dans jour1/librairies
 echo "Fin du script setup.sh exécuté avec succès"
 
 
+# Revise le Jour 3.
